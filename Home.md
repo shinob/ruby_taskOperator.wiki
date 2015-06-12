@@ -2,7 +2,7 @@
 
 Welcome to the ruby_taskOperator wiki!
 
-シンプルにタスクを管理するためのツールです。
+シンプルにタスクを管理するためのWebアプリケーションです。
 
 ## 用語
 
